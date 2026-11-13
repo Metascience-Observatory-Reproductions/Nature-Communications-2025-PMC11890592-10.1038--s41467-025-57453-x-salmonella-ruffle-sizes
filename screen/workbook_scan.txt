@@ -1,0 +1,15 @@
+Supp Figure 7 column H row 6: stream position 10, scale 20, 15 of 15 rows
+Supp Figure 7 column H row 11: stream position 15, scale 20, 10 of 15 rows
+Supp Figure 7 column I row 6: stream position 190, scale 10, 15 of 15 rows
+Supp Figure 7 column I row 11: stream position 195, scale 10, 10 of 15 rows
+Supp Figure 7 column J row 6: stream position 55, scale 15, 15 of 15 rows
+Supp Figure 7 column J row 11: stream position 60, scale 15, 10 of 15 rows
+Supp Figure 7 column K row 6: stream position 70, scale 15, 15 of 15 rows
+Supp Figure 7 column K row 11: stream position 75, scale 15, 10 of 15 rows
+Supp Figure 10 column J row 16: stream position 115, scale 15, 15 of 15 rows
+Supp Figure 10 column J row 21: stream position 120, scale 15, 10 of 15 rows
+Supp Figure 10 column K row 16: stream position 145, scale 10, 15 of 15 rows
+Supp Figure 10 column K row 21: stream position 150, scale 10, 10 of 15 rows
+Supp Figure 10 column L row 16: stream position 130, scale 15, 15 of 15 rows
+Supp Figure 10 column L row 21: stream position 135, scale 15, 10 of 15 rows
+windows tested: 1265
