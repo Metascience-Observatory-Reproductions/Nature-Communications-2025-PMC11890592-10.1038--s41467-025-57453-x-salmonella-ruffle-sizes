@@ -216,3 +216,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the Canadian Institutes of Health Research (FDN#154329 to JHB, FDN#143202 to SG and FDN#408445 to AMM), the Natural Sciences and Engineering Research Council (RGPIN#04330 to JHB), the Leona M. and Harry B. Helmsley Charitable Trust to AMM, and the National Institutes of Health Research (NIDDK RC2DK122532 and NIDDK RC2DK118640 to AMM)."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
