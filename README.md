@@ -219,4 +219,4 @@ python checks.py
 cd rngdetect_replay_kit && python replay.py
 ```
 
-**Funding stated** (Acknowledgements). "This work was supported by the Canadian Institutes of Health Research (FDN#154329 to JHB, FDN#143202 to SG and FDN#408445 to AMM), the Natural Sciences and Engineering Research Council (RGPIN#04330 to JHB), the Leona M. and Harry B. Helmsley Charitable Trust to AMM, and the National Institutes of Health Research (NIDDK RC2DK122532 and NIDDK RC2DK118640 to AMM)."
+**Funding stated** (Acknowledgements). "This work was supported by the Canadian Institutes of Health Research (FDN#154329 to JHB, FDN#143202 to SG and FDN#408445 to AMM), the Natural Sciences and Engineering Research Council (RGPIN#04330 to JHB), the Leona M. and Harry B. Helmsley Charitable Trust to AMM, and the National Institutes of Health Research (NIDDK RC2DK122532 and NIDDK RC2DK118640 to AMM). […] Infrastructure for the Brumell Laboratory was provided by a John Evans Leadership Fund grant from the Canadian Foundation for Innovation and the Ontario Innovation Trust."
